@@ -64,9 +64,13 @@ Tools ▸ WithoutBG ▸ Remove Background…
 
 The plugin adds an unapplied layer mask from the server’s alpha matte. Review it, then use **Layer ▸ Mask ▸ Apply Layer Mask** to commit.
 
+![Remove Background in GIMP](images/remove-background.gif)
+
 ### Fix the mask with Smart brush
 
 Something went missing, or a bit of background stayed? Paint over it instead of fixing the mask by hand:
+
+![Smart brush in GIMP](images/smart-brush.gif)
 
 1. Select the layer and open **Tools ▸ WithoutBG ▸ Smart Brush…**. The dialog shows the cutout on a checkerboard.
 2. Draw right on it. **Keep** (green) goes over what went missing, **Remove** (red) over what should go. Strokes are smoothed, so a rough line is enough. One stroke on an object will do.
